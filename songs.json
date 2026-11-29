@@ -2,7 +2,7 @@
     {
         "title": "Radar",
         "vocals": "Kaai Yuki",
-        "bpm": 54,
+        "bpm": 108,
         "link": "https://youtu.be/xyrUvwVpDRI",
         "album": 2,
         "date": 1647943548000
@@ -10,7 +10,7 @@
     {
         "title": "Harunanshiki",
         "vocals": "Asumi Shuo & Asumi Ririse",
-        "bpm": 72,
+        "bpm": 144,
         "link": "https://youtu.be/1nZwWpHF0mQ",
         "date": 1754017203000
     },
@@ -31,7 +31,7 @@
     {
         "title": "Kimi ni Kaikisen",
         "vocals": "Kaai Yuki",
-        "bpm": 101,
+        "bpm": 202,
         "link": "https://youtu.be/3NLsyjOH92k",
         "date": 1648292414000
     },
@@ -46,7 +46,7 @@
     {
         "title": "SAKASAMA Girl Feeling",
         "vocals": "Kaai Yuki",
-        "bpm": 109,
+        "bpm": 117,
         "link": "https://youtu.be/n8O_gZ0Ebbs",
         "album": 1,
         "date": 1605003048000
@@ -61,7 +61,7 @@
     {
         "title": "Tenkyuu",
         "vocals": "Kaai Yuki",
-        "bpm": 115,
+        "bpm": 116,
         "link": "https://youtu.be/1_8pQVYJtwQ",
         "album": 2,
         "date": 1647943573000
@@ -69,7 +69,7 @@
     {
         "title": "Tears Radar",
         "vocals": "Kaai Yuki",
-        "bpm": 117,
+        "bpm": 194,
         "link": "https://youtu.be/vyfNM-tIfiw",
         "date": 1464434681000
     },
@@ -105,7 +105,7 @@
     {
         "title": "Secret Music",
         "vocals": "Kaai Yuki",
-        "bpm": 128,
+        "bpm": 120,
         "link": "https://youtu.be/sXc204xHj8g",
         "date": 1456135377000
     },
@@ -155,7 +155,7 @@
     {
         "title": "KOHAKU",
         "vocals": "Sou",
-        "bpm": 142,
+        "bpm": 173,
         "link": "https://youtu.be/ej4NhboDYaA",
         "date": 1721124029000
     },
@@ -247,7 +247,7 @@
     {
         "title": "忘れん坊の猫かぶり",
         "vocals": "Kagamine Rin",
-        "bpm": 158,
+        "bpm": 155,
         "link": "https://youtu.be/KLxigReVbk8",
         "dateAccuracy": "y",
         "date": 1401580800000
@@ -318,7 +318,7 @@
     {
         "title": "遷移一区画",
         "vocals": "Kaai Yuki",
-        "bpm": 178,
+        "bpm": 176,
         "link": "https://youtu.be/JtYuM06hi3I",
         "dateAccuracy": "y",
         "date": 1433116800000
@@ -455,14 +455,14 @@
     {
         "title": "Lost Umbrella",
         "vocals": "Kaai Yuki",
-        "bpm": 274,
+        "bpm": 137,
         "link": "https://youtu.be/DeKLpgzh-qQ",
         "date": 1519736436000
     },
     {
         "title": "Lost Umbrella 2021 REMIX",
         "vocals": "Kaai Yuki",
-        "bpm": 320,
+        "bpm": 137,
         "link": "https://x.com/inabakumori/status/1363832292645298185",
         "date": 1614005100000
     }
