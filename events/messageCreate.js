@@ -332,11 +332,11 @@ module.exports = {
             && !checkProfanity(message.content).containsProfanity
         ) {
             if (today(12, 4, message.createdTimestamp, "Asia/Tokyo")) {
-                message.react("🍎")
+                message.react("🍎").catch(err => console.log(err));
             }
             if (today(9, 16, message.createdTimestamp, "America/Sao_Paulo") && message.author.id == "1502008003870593108") {
-                message.react("🍎")
-                message.react("1453721037324812289")
+                message.react("🍎").catch(err => console.log(err));
+                message.react("1453721037324812289").catch(err => console.log(err));
             }
             const msg = message.content.replaceAll(/<@(&|)[0-9]+>/g, "").replaceAll(/http(s|)m:\/\/\S*/g, "");
             if (msg.split(/\s+/).length > 3) learn(msg);
