@@ -1,7 +1,8 @@
 const { SlashCommandBuilder, EmbedBuilder } = require("discord.js")
 
 const contributionList = {
-    "658854081590198272": "Helped hosting the `/boil` command's API"
+    "658854081590198272": "Helped hosting the `/boil` command's API",
+    "1502008003870593108": "Helped hosting the `/boil` and `/salt` command's API",
 }
 
 module.exports = {
