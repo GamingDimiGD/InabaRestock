@@ -1,0 +1,33 @@
+{
+    "component": [
+        {
+            "type": 17,
+            "spoiler": false,
+            "accent_color": 11711154,
+            "components": [
+                {
+                    "type": 10,
+                    "content": "## InabaRestock's official website(?)"
+                },
+                {
+                    "type": 14,
+                    "divider": true,
+                    "spacing": 1
+                },
+                {
+                    "type": 1,
+                    "components": [
+                        {
+                            "id": 634858689,
+                            "type": 2,
+                            "style": 5,
+                            "label": "Invite",
+                            "url": "https://discord.com/oauth2/authorize?client_id=1410941750641561730",
+                            "action_set_id": "18665723"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

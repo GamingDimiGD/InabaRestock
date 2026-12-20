@@ -139,6 +139,13 @@ const express = require('express');
 const app = express();
 const PORT = process.env.PORT || 13391;
 
+app.use((req, res, next) => {
+    console.log(req.headers);
+    console.log(req.headers['user-agent']);
+
+    next();
+})
+
 app.use(express.static(path.join(__dirname, 'public')));
 
 app.listen(PORT, () => {
