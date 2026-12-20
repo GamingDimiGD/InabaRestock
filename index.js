@@ -161,7 +161,7 @@ app.get('/api/checkData', (req, res) => {
 
 app.get('/embeds/components', (req, res) => {
     const components = JSON.parse(fs.readFileSync(path.join(__dirname, 'components.json')))
-    components.component.components[2].content = itemData.allItemsCache.map(r => `${r.name}: ${r.soldOut ? "❌" : "✅"}\n`)
+    components.component.components[2].content = itemData.allItemsCache.map(r => `${r.name}: ${r.soldOut ? "❌" : "✅"}`).join('\n')
     res.json(components)
 })
 
