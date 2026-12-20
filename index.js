@@ -160,9 +160,44 @@ app.get('/api/checkData', (req, res) => {
 });
 
 app.get('/embeds/components', (req, res) => {
-    const components = JSON.parse(fs.readFileSync(path.join(__dirname, 'components.json')))
-    components.component.components[2].content = itemData.allItemsCache.map(r => `${r.name}: ${r.soldOut ? "❌" : "✅"}`).join('\n')
-    res.json(components)
+    res.json({
+        "component": {
+            "type": 17,
+            "accent_color": 11711154,
+            "components": [
+                {
+                    "type": 10,
+                    "content": "## InabaRestock's official website(?)"
+                },
+                {
+                    "type": 14,
+                    "divider": true,
+                    "spacing": 1
+                },
+                ...itemData.allItemsCache.map(r => ({
+                    "type": 10,
+                    "content": `-# ${r.name}: ${r.soldOut ? "❌" : "✅"}`
+                })),
+                {
+                    "type": 14,
+                    "divider": true,
+                    "spacing": 1
+                },
+                {
+                    "type": 1,
+                    "components": [
+                        {
+                            "id": 634858689,
+                            "type": 2,
+                            "style": 5,
+                            "label": "Invite",
+                            "url": "https://discord.com/oauth2/authorize?client_id=1410941750641561730"
+                        }
+                    ]
+                }
+            ]
+        }
+    })
 })
 
 client.login(process.env.TOKEN);
