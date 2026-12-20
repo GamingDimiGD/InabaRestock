@@ -20,8 +20,7 @@
                         "type": 2,
                         "style": 5,
                         "label": "Invite",
-                        "url": "https://discord.com/oauth2/authorize?client_id=1410941750641561730",
-                        "action_set_id": "18665723"
+                        "url": "https://discord.com/oauth2/authorize?client_id=1410941750641561730"
                     }
                 ]
             }
