@@ -201,7 +201,7 @@ module.exports = {
             autoResponseServers = JSON.parse(fs.readFileSync('./data/autoResponseServers.json', 'utf-8')),
             secretResponses = JSON.parse(fs.readFileSync('./data/secretAutoResponses.json', 'utf-8'))
         const colorRegex = /(?<=((Restock|Daughter),( (use|embrace) (your|thy) divine powers and)* turn me) )[\s\S]+$/gi
-        if (message.guild && message.guild.id === '1410959974842236930' && message.author.id === '766856785444864010' && message.content.match(colorRegex)) {
+        if (message.guild && message.guild.id === process.env.HOME && message.author.id === '766856785444864010' && message.content.match(colorRegex)) {
             let [colorRegexMatch] = message.content.match(colorRegex);
             if (!colorRegexMatch.match(/#[\da-f]{6}/i)) {
                 Object.keys(colors).forEach(color => {
@@ -343,7 +343,7 @@ module.exports = {
         }
         try {
             if (message.guild && Object.keys(autoResponseServers).includes(message.guild.id) && autoResponseServers[message.guild.id].enabled) {
-                const { responses } = autoResponseServers[message.guild.id],
+                const responses = autoResponseServers[message.guild.id].sync ? autoResponseServers[message.guild.id].responses.concat(autoResponseServers[process.env.HOME].responses) : autoResponseServers[message.guild.id].responses,
                     { disabledAutoResponses: disabledAutoResponseServers } = JSON.parse(fs.readFileSync('./data/users.json', 'utf-8'))[message.author.id] || {},
                     disabledAutoResponses = disabledAutoResponseServers?.[message.guild.id] || [];
                 for (const response of responses) {
@@ -381,7 +381,7 @@ module.exports = {
                     }
                 }
             }
-            if (message.guild && message.guild.id === '1410959974842236930') {
+            if (message.guild && message.guild.id === process.env.HOME) {
 
                 const prefix = '!'
                 if (message.content.startsWith(prefix)) {
