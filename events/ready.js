@@ -2,7 +2,7 @@ const { Events, REST, Routes } = require('discord.js');
 const { getItems, commands, checkDuration, dimiOnlyCommands } = require("../index.js");
 const { gainSentience } = require('../ai/gainSentience.js');
 const fs = require('fs'), path = require('path');
-const adminCommandServers = [process.env.HOME, '1549429841940451381']
+const adminCommandServers = [process.env.HOME_SERVER, '1549429841940451381']
 
 module.exports = {
     name: Events.ClientReady,

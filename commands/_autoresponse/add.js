@@ -51,7 +51,7 @@ module.exports = {
             return await interaction.reply('Invalid trigger(s) or response, responses should be less than 500 characters, triggers should be less than 50 characters and less than 5 triggers.');
         }
         if (!autoResponseServers[interaction.guild.id]) autoResponseServers[interaction.guild.id] = { enabled: true, responses: [] };
-        if (autoResponseServers[interaction.guild.id].responses.length > 100 && interaction.guild.id !== process.env.HOME) return await interaction.reply('You have reached the maximum number of autoresponses.');
+        if (autoResponseServers[interaction.guild.id].responses.length > 100 && interaction.guild.id !== process.env.HOME_SERVER) return await interaction.reply('You have reached the maximum number of autoresponses.');
         const stickerID = interaction.options.getString('sticker_id')
         if (stickerID) {
             if (isNaN(parseInt(stickerID))) return await interaction.reply('Invalid sticker ID.\n-# Enable developer mode > open sticker menu > right click the sticker > copy ID');
