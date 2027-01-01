@@ -346,7 +346,6 @@ module.exports = {
                 const responses = autoResponseServers[message.guild.id].sync ? autoResponseServers[message.guild.id].responses.concat(autoResponseServers[process.env.HOME].responses) : autoResponseServers[message.guild.id].responses,
                     { disabledAutoResponses: disabledAutoResponseServers } = JSON.parse(fs.readFileSync('./data/users.json', 'utf-8'))[message.author.id] || {},
                     disabledAutoResponses = disabledAutoResponseServers?.[message.guild.id] || [];
-                console.log(autoResponseServers[message.guild.id].responses)
                 for (const response of responses) {
                     if (response.triggers.some(trigger => disabledAutoResponses.includes(trigger))) continue;
                     if (response.type === 'exact' && response.triggers.some(trigger => trigger.toLowerCase() === message.content.toLowerCase())) {
@@ -438,7 +437,8 @@ module.exports = {
                 }
             }
         } catch (error) {
-            console.error(`[Discord] Error processing autoResponse: ${error}`);
+            console.error(`[Discord] Error processing autoResponse`);
+            console.error(error)
         }
     },
     pageLength, today, cHandler
