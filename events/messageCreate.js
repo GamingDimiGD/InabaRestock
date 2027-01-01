@@ -343,7 +343,6 @@ module.exports = {
         }
         try {
             if (message.guild && Object.keys(autoResponseServers).includes(message.guild.id) && autoResponseServers[message.guild.id].enabled) {
-                console.log(process.env.HOME_SERVER)
                 const responses = autoResponseServers[message.guild.id].sync ? autoResponseServers[message.guild.id].responses.concat(autoResponseServers[process.env.HOME_SERVER].responses) : autoResponseServers[message.guild.id].responses,
                     { disabledAutoResponses: disabledAutoResponseServers } = JSON.parse(fs.readFileSync('./data/users.json', 'utf-8'))[message.author.id] || {},
                     disabledAutoResponses = disabledAutoResponseServers?.[message.guild.id] || [];
